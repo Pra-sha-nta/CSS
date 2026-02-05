@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            border: 2px solid black;
+           
+            position: absolute;
+            top: 300px;
+            left: 300px;
+
+
+            /* animation-name: example;
+            animation-duration:4s;
+            /* animation-timing-function: linear; */
+            /* animation-delay: 0s;
+            animation-iteration-count: 5;
+            animation-direction: alternate; */ 
+
+            animation: example 2s linear 1s 5 alternate;
+        }
+
+        .percentage{
+            height: 100px;
+            width: 100px;
+            background-color: aqua;
+            border: 2px solid black;
+            position: absolute;
+            top: 800px;
+            left: 300px;
+
+            animation: percentage 10s linear 1s 5 alternate;
+        }
+
+        @keyframes example{
+            from{   left: 0px;
+                    background-color: green;}
+
+            to{     left: 600px;
+                    background-color: red;
+                color: white;}
+            
+        }
+
+        @keyframes percentage{
+            0%{ left: 0px;
+                background-color: green;}
+            25%{ 
+                background-color: red;
+                color: white;}
+            50%{ 
+                background-color: green;
+                color: yellow;}
+            75%{ 
+                background-color: red;
+                color: black;}
+            100%{ left: 600px;
+                background-color: green;
+                color: blue;}
+        }
+        
+    </style>
+</head>
+<body>
+    <div>
+i am animate
+    </div>
+    <div class="percentage">Percentage in keyframes</div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+#div{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+    /* border-style: dotted;
+    border-style: dashed;
+    border-style: double;
+    border-style: groove;
+    border-style: ridge;
+    border-style: inset;
+    border-style: outset; */
+}
+h1{ height: 500px;
+    width: 500px;
+    background-color: green;
+    border-style: groove;
+    border-color: blue;
+    border-width: 5px;
+    text-align: center;
+     border: 3px solid red;
+     border-radius: 20px;
+     
+
+    /* here when we do text align, content moves to center of border not the whole window */
+}
+
+h2{
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    border-radius: 50%;
+    text-align: center;
+    
+}

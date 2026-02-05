@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+
+            position : absolute;
+            top: 50px;
+            left: 50px;
+            /* transform: rotate(90deg); */
+            /* rotate: y 45deg; */
+            /* transform: scale(2,1); */
+            /* transform: translate(100px, 100px); */
+            transition: all 10s ease-in-out;
+        }
+        div:hover{
+            transform: scale(2,1);
+            background-color: red;
+            transform:translate(0px, 100px);
+            transform:skew(3600deg);
+        }
+    </style>
+</head>
+<body>
+    <div>i am transform</div>
+</body>
+</html>

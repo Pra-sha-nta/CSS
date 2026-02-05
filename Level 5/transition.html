@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+            /* transition-property: all;
+            transition-duration: 0.5s;
+            transition-timing-function: steps(9);
+            transition-delay: 1s;
+             */
+             transition: all 2s steps(9) 1s;
+        }
+        div:hover{
+            background-color: red;
+        }
+        div:active{
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        i am transition
+    </div>
+</body>
+</html>

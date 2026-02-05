@@ -1,0 +1,49 @@
+body{
+    text-align: center;
+}
+
+div{
+    height: 100px;
+    width: 50px;
+    
+    border: 2px solid black;
+   
+    display: inline-block;
+    
+}
+
+#container{
+    width: 600px;
+    height: 300px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    /*   align-items: center */
+    /* flex-direction: column; */
+    /* flex-direction: row-reverse; */
+    flex-direction: row;
+
+    /* flex-wrap: wrap; */
+    align-items: flex-start;
+    /* align-content: center; */
+}
+
+#box1{
+    background-color: red;
+}
+#box2{
+    background-color: green;
+    height: 200px;
+    flex-shrink: 2; 
+    
+}
+#box3{
+    background-color: blue;
+    height: 75px;
+}
+#box4{
+    background-color: yellow;
+}
+#box5{
+    background-color:aqua;
+}
